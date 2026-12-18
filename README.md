@@ -1,4 +1,4 @@
-# ASCII Motion - Real-Time Video to ASCII Art Studio
+# ASCII Motion — Real-Time Video to ASCII Art Studio
 
 [![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)](https://ascii-motion-six.vercel.app)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -6,15 +6,15 @@
 
 > Transform videos into full-color, animated ASCII art using a professional, browser-based video editing studio.
 
-## ?? Live Site
+## 🌐 Live Site
 
-**[Open ASCII Motion Live](https://ascii-motion-six.vercel.app)**
+**[Open ASCII Motion Live: https://ascii-motion-six.vercel.app](https://ascii-motion-six.vercel.app)**
 
 Import a clip, edit every visual detail in real time, and export the result. No account, backend, or API key required.
 
 ---
 
-## ? Features at a Glance
+## ✨ Features at a Glance
 
 | Category | Capabilities |
 | --- | --- |
@@ -27,14 +27,14 @@ Import a clip, edit every visual detail in real time, and export the result. No 
 | Presets | Built-in looks, locally saved custom presets, undo/redo and reset |
 | Export | WebM, MP4 (when supported), animated GIF, PNG, JPG, plain text and ZIP frame sequence; resolution, frame rate, quality and audio options |
 
-## ?? Creative Workflow
+## 🎬 Creative Workflow
 
 1. Import a clip or use the built-in demo.
 2. Adjust the ASCII character density, typography, color and effects in the right-hand panels.
 3. Compare the original and transformed preview; scrub or trim the timeline.
 4. Choose **Export**, select a format and quality, and download the result.
 
-## ??? Architecture & Rendering Pipeline
+## 🏗️ Architecture & Rendering Pipeline
 
 ```mermaid
 flowchart LR
@@ -49,7 +49,7 @@ flowchart LR
 
 Each source frame is sampled into a grid. Pixel luminance determines the glyph density, RGB values tint the glyph mask, and the Canvas 2D compositor applies the chosen visual effects. Mediabunny processes media exports using browser-supported codecs; GIF and ZIP exports use dedicated client-side libraries.
 
-## ??? Tech Stack
+## 🛠️ Tech Stack
 
 | Technology | Purpose |
 | --- | --- |
@@ -62,26 +62,26 @@ Each source frame is sampled into a grid. Pixel luminance determines the glyph d
 | esbuild | JavaScript bundling |
 | Vercel | Static production hosting |
 
-## ?? Project Structure
+## 📂 Project Structure
 
 ```text
 ASCII-Motion/
-��� app.js                 # Editor, rendering, playback and export logic
-��� dist/
-�   ��� index.html         # Editor layout
-�   ��� style.css          # Responsive dark studio styling
-�   ��� app.js             # Generated browser bundle
-�   ��� Flux.webm          # Built-in demo clip
-�   ��� *.woff2            # Bundled monospace fonts
-�   ��� *-LICENSE.txt     # Original font license notices
-��� package.json
-��� package-lock.json
-��� vercel.json
-��� LICENSE
-��� THIRD_PARTY_NOTICES.md
+├── app.js                 # Editor, rendering, playback and export logic
+├── dist/
+│   ├── index.html         # Editor layout
+│   ├── style.css          # Responsive dark studio styling
+│   ├── app.js             # Generated browser bundle
+│   ├── Flux.webm          # Built-in demo clip
+│   ├── *.woff2            # Bundled monospace fonts
+│   └── *-LICENSE.txt     # Original font license notices
+├── package.json
+├── package-lock.json
+├── vercel.json
+├── LICENSE
+└── THIRD_PARTY_NOTICES.md
 ```
 
-## ?? Getting Started
+## 🚀 Getting Started
 
 Install Node.js 22 or newer, then run:
 
@@ -102,14 +102,14 @@ python -m http.server 5173 --bind 127.0.0.1 --directory dist
 
 Build the editor with `npm run build`. The generated bundle is written to `dist/app.js`; other static assets remain in `dist/`.
 
-## ?? Deployment
+## ☁️ Deployment
 
 Import the GitHub repository into Vercel. The included `vercel.json` specifies the install command, build command and output directory. No environment variables or backend are required.
 
-## ?? Privacy & Browser Compatibility
+## 🔒 Privacy & Browser Compatibility
 
 Media processing takes place locally in the browser. MP4 export requires available H.264 and AAC encoders; WebM uses VP9/Opus. Supported video formats and encoding speeds depend on the browser and device. Long clips, higher frame rates and high-resolution exports may require substantial memory. Use a short trim for large GIFs or frame sequences.
 
-## ?? License
+## 📜 License
 
 Copyright (c) 2026 arupb4531. Original project code is licensed under the [MIT License](LICENSE). Bundled fonts and third-party libraries keep their respective licenses; see [Third-Party Notices](THIRD_PARTY_NOTICES.md). The demo media is not covered by the project's MIT license.
