@@ -1,0 +1,7 @@
+# Count original source files in GitHub's language breakdown.
+app.js linguist-language=JavaScript -linguist-generated -linguist-vendored linguist-detectable
+dist/index.html linguist-language=HTML -linguist-generated -linguist-vendored linguist-detectable
+dist/style.css linguist-language=CSS -linguist-generated -linguist-vendored linguist-detectable
+
+# Compiled bundle contains dependencies; exclude it to avoid inflating JavaScript stats.
+dist/app.js linguist-generated linguist-vendored
