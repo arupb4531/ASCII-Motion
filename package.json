@@ -1,0 +1,1 @@
+{"private":true,"dependencies":{"esbuild":"latest","fflate":"latest","gifenc":"latest","lucide":"latest","mediabunny":"latest"},"scripts":{"build":"esbuild app.js --bundle --minify --outfile=dist/app.js","dev":"esbuild app.js --bundle --minify --outfile=dist/app.js --servedir=dist --serve=127.0.0.1:5173"}}
